@@ -10,7 +10,9 @@ python dynamic_quantization.py
 ```
 
 ## Static quantization
+To obtain a statically quantized model, you need to repeat the same steps as with the [training of a conventional model](https://colab.research.google.com/drive/1ehGGGCUqa-1dQDS_9E84YfyoOgnRgDKC), but the word "quat" is attributed to the names of the scripts being executed
 
 ```console
-python dynamic_quantization.py
+python quant_train.py
+python clf_train.py
 ```
