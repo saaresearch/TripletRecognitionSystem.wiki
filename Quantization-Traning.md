@@ -14,5 +14,9 @@ To obtain a statically quantized model, you need to repeat the same steps as wit
 
 ```console
 python quant_train.py
+
+```
+
+```console
 python clf_train.py
 ```
