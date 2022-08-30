@@ -5,5 +5,5 @@ Welcome to the TripletRecognitionSystem wiki!Here you'll find useful tutorials, 
 * [Step by step guide for training Triplet model](https://colab.research.google.com/drive/1ehGGGCUqa-1dQDS_9E84YfyoOgnRgDKC)
 
 Library Features:
-* [Obtaining statically and dynamically quantified classification models](https://github.com/WEBSTERMASTER777/TripletRecognitionSystem/wiki/Quantization-Traning)
+* [Obtaining statically and dynamically quantified of classification models](https://github.com/WEBSTERMASTER777/TripletRecognitionSystem/wiki/Quantization-Traning)
 * 
