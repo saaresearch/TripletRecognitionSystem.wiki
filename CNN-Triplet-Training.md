@@ -1,4 +1,4 @@
-# Instructions for training CNN triplet network with a classifier
+# Documentation for training CNN triplet network with a classifier
 
 All the necessary software scenarios for training and using the convolutional neural network model are available in our repository. Features of neural network training on image triplets helps to achieve high accuracy for small sets of training data
 
