@@ -6,6 +6,6 @@ Welcome to the TripletRecognitionSystem wiki!Here you'll find useful tutorials, 
 * [Example of using a model for bot Telegram](https://github.com/WEBSTERMASTER777/telegrambot)
 * [Example of using a model for android application](https://github.com/WEBSTERMASTER777/AndroidRecognitionApp)
 
-Library Features:
+# User Documentation
 * [Obtaining statically and dynamically quantified of classification triplet models](https://github.com/WEBSTERMASTER777/TripletRecognitionSystem/wiki/Quantization-Traning)
 * [Training CNN Triplet networks](https://github.com/WEBSTERMASTER777/TripletRecognitionSystem/wiki/Quantization-Traning)
