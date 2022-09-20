@@ -1,4 +1,4 @@
-# Documentation for training CNN triplet network with a classifier
+# Documentation for training CNN triplet network 
 
 All the necessary software scenarios for training and using the convolutional neural network model are available in our repository. Features of neural network training on image triplets helps to achieve high accuracy for small sets of training data
 
@@ -92,6 +92,13 @@ After filling in the configuration file, run script `train.py`. If you need slit
 python train.py --split 
 ```
 
-During the training process, images with the distribution of classes are saved ``` plot_embeddings_img``` on config
+During the training process, images with the distribution of classes are saved ``` plot_embeddings_img``` on config.   
+For train:
+            
+![img_2.png](img_2.png)
 
-![img.png](img.png)
+For test:
+
+![img_3.png](img_3.png)
+
+After training, the weights of the model will be saved in the path specified in `model_save_path`.
