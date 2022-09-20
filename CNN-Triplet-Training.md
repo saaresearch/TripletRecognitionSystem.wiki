@@ -1,4 +1,4 @@
-# Documentation for training CNN triplet network 
+# Documentation for training CNN triplet network with MLP classifier
 
 All the necessary software scenarios for training and using the convolutional neural network model are available in our repository. Features of neural network training on image triplets helps to achieve high accuracy for small sets of training data
 
@@ -101,4 +101,49 @@ For test:
 
 ![img_3.png](img_3.png)
 
-After training, the weights of the model will be saved in the path specified in `model_save_path`.
+The weights of the model will be saved in the path specified in `model_save_path`.
+
+
+After training the extractor model, you can start training the classifier model, and further assembling it all into one model.
+To start learning, you need to run the script `classifier_train.py`
+
+```python
+python classifier_train.py
+```
+As a result of executing the script, three models appear in the root folder of the repository.
+* **classifier.pt** - MLP classifier model
+* **model.pt** - Trace CNN + MLP model
+* **mobilemodel.pt** - Model for Android application 
+
+To get the predictions of the model, you need to use the script ``perceptron_script.py`` with config on `config/script_percep_param.yaml`
+
+```` yaml
+# Path to model 
+model: model.pt
+
+# How many of the nearest points are required for the extraction
+topn: 3
+
+# Path to file with class names
+class_names: classes2.txt
+
+#Path to save prediction 
+prediction_savefile: data_file.json # or False if not save
+````
+
+Run script: 
+```python
+python perceptron_script.py
+```
+
+Example output:
+````
+        1 rice_leaf_diseases__Brown spot
+        2 rice_leaf_diseases__Bacterial leaf blight
+        3 rice_leaf_diseases__Leaf smut
+````
+
+
+
+
+
