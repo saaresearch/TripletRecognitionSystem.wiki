@@ -102,11 +102,9 @@ python quant_train.py
 ```
 Train classifier:
 ```console
-python clf_train.py
+python quant_clf_train.py
 ```
-```python
-python classifier_train.py
-```
+
 As a result of executing the script, three models appear in the root folder of the repository.
 * **classifier.pt** - MLP classifier model
 * **model.pt** - Static quantization CNN + MLP model
