@@ -9,5 +9,5 @@ Welcome to the TripletRecognitionSystem wiki! Here you'll find useful tutorials,
 
 
 # User Documentation
-* [Statically and dynamically quantified of classification triplet models](https://github.com/WEBSTERMASTER777/TripletRecognitionSystem/wiki/Quantization-Traning)
+* [Statically and dynamically quantified of classification Triplet models](https://github.com/WEBSTERMASTER777/TripletRecognitionSystem/wiki/Quantization-Traning)
 * [Training CNN Triplet networks with MLP classifier](https://github.com/WEBSTERMASTER777/TripletRecognitionSystem/wiki/CNN-Triplet-Training)
